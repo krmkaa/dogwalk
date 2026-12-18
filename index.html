@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DogWalk — выгул и передержка собак в Москве. Надёжно, с любовью и фотоотчётом. Выгул от 500₽, передержка от 1200₽/сутки.">
+  <meta name="theme-color" content="#FF7A00">
+  <title>DogWalk — выгул и передержка собак в Москве</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Nunito:wght@800;900&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/hero.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo" aria-label="DogWalk — на главную">Dog<span>Walk</span></a>
+
+      <nav class="nav" id="nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li><a href="#services" class="nav__link">Услуги</a></li>
+          <li><a href="#gallery" class="nav__link">Галерея</a></li>
+          <li><a href="#prices" class="nav__link">Цены</a></li>
+          <li><a href="#team" class="nav__link">Команда</a></li>
+          <li><a href="#reviews" class="nav__link">Отзывы</a></li>
+          <li><a href="#join" class="nav__link">Вакансии</a></li>
+          <li><a href="#contacts" class="nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button type="button" class="apps-btn" id="appsOpen" aria-haspopup="dialog" aria-controls="appsModal">
+          <span class="apps-btn__label">Мои заявки</span>
+          <span class="apps-btn__count" id="appsCount" aria-label="Количество заявок">0</span>
+        </button>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Включить тёмную тему">🌙</button>
+        <button type="button" class="icon-btn burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" role="img" aria-label="Счастливый ретривер на прогулке в парке">
+      <div class="container">
+        <div class="hero__content">
+          <span class="hero__badge">🐾 Работаем 7 дней в неделю</span>
+          <h1 class="hero__title">Выгул и передержка собак <span>в Москве</span></h1>
+          <p class="hero__subtitle">Пока вы на работе или в отпуске, ваш пёс гуляет, ест по расписанию и получает много любви. Фото- и видеоотчёт после каждой прогулки.</p>
+          <div class="hero__actions">
+            <a href="#contacts" class="btn btn--primary">Оставить заявку</a>
+            <a href="#prices" class="btn btn--outline">Смотреть цены</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" role="region" aria-label="Наши гарантии">
+      <ul class="marquee__track">
+        <li>Страхуем ответственность на 100 000₽</li>
+        <li>GPS-маршрут каждой прогулки</li>
+        <li>Один выгульщик за питомцем</li>
+        <li>Договор и расписка за ключи</li>
+        <li>Ветклиника-партнёр 24/7</li>
+        <li>Замена выгульщика за 2 часа</li>
+        <li aria-hidden="true">Страхуем ответственность на 100 000₽</li>
+        <li aria-hidden="true">GPS-маршрут каждой прогулки</li>
+        <li aria-hidden="true">Один выгульщик за питомцем</li>
+        <li aria-hidden="true">Договор и расписка за ключи</li>
+        <li aria-hidden="true">Ветклиника-партнёр 24/7</li>
+        <li aria-hidden="true">Замена выгульщика за 2 часа</li>
+      </ul>
+    </div>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow">Услуги</span>
+          <h2 class="section__title">Чем мы можем помочь</h2>
+          <p class="section__text">Берём на себя заботу о вашем питомце — от короткой прогулки до проживания у нас дома.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">🦮</div>
+            <h3 class="card__title">Выгул 30 мин</h3>
+            <p class="card__text">Активная прогулка в ближайшем парке, игры и общение. Пришлём фото и маршрут прогулки.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">🏡</div>
+            <h3 class="card__title">Передержка на дому</h3>
+            <p class="card__text">Уютная квартира, без клеток и вольеров. Питомец живёт как дома — с прогулками 3 раза в день.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">🦴</div>
+            <h3 class="card__title">Кормление и уход</h3>
+            <p class="card__text">Покормим по вашему расписанию, дадим лекарства, вычешем шерсть и помоем лапы после улицы.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="steps">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow">Как мы работаем</span>
+          <h2 class="section__title">От заявки до первой прогулки — один день</h2>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num" aria-hidden="true">1</span>
+            <h3 class="step__title">Заявка</h3>
+            <p class="step__text">Оставляете заявку на сайте — перезваниваем за 15 минут.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num" aria-hidden="true">2</span>
+            <h3 class="step__title">Знакомство</h3>
+            <p class="step__text">Бесплатно приезжаем познакомиться с питомцем и обсудить привычки.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num" aria-hidden="true">3</span>
+            <h3 class="step__title">Договор</h3>
+            <p class="step__text">Фиксируем расписание, цену и ответственность в договоре.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num" aria-hidden="true">4</span>
+            <h3 class="step__title">Прогулки и отчёты</h3>
+            <p class="step__text">Гуляем по графику и присылаем фото, видео и GPS-маршрут.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow">Галерея</span>
+          <h2 class="section__title">Наши хвостатые клиенты</h2>
+          <p class="section__text">Кадры из фотоотчётов, которые мы присылаем хозяевам. Нажмите на фото, чтобы увеличить.</p>
+        </div>
+
+        <div class="gallery">
+          <button type="button" class="gallery__item gallery__item--wide reveal" data-index="0">
+            <img src="img/gallery-pack.jpg" width="1200" height="800" alt="Выгульщик гуляет с хаски, лабрадором и биглем в зимнем парке" loading="lazy">
+            <span class="gallery__caption">Групповая прогулка зимой</span>
+          </button>
+          <button type="button" class="gallery__item reveal" data-index="1">
+            <img src="img/gallery-corgi.jpg" width="1200" height="800" alt="Счастливый корги бежит по траве в осеннем парке" loading="lazy">
+            <span class="gallery__caption">Корги Буся</span>
+          </button>
+          <button type="button" class="gallery__item gallery__item--tall reveal" data-index="2">
+            <img src="img/gallery-shepherd.jpg" width="600" height="800" alt="Улыбающаяся немецкая овчарка на поводке в парке" loading="lazy">
+            <span class="gallery__caption">Овчарка Рекс</span>
+          </button>
+          <button type="button" class="gallery__item reveal" data-index="3">
+            <img src="img/gallery-pug.jpg" width="1200" height="800" alt="Мопс сидит на диване с пледом в квартире на передержке" loading="lazy">
+            <span class="gallery__caption">Мопс Персик на передержке</span>
+          </button>
+          <button type="button" class="gallery__item reveal" data-index="4">
+            <img src="img/gallery-jack.jpg" width="1200" height="800" alt="Джек-рассел-терьер в прыжке ловит мяч" loading="lazy">
+            <span class="gallery__caption">Игры с мячом</span>
+          </button>
+          <button type="button" class="gallery__item gallery__item--wide reveal" data-index="5">
+            <img src="img/gallery-puppy.jpg" width="1200" height="800" alt="Щенка лабрадора бережно вычёсывают щёткой" loading="lazy">
+            <span class="gallery__caption">Вычёсывание и уход</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="prices">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow">Цены</span>
+          <h2 class="section__title">Честные цены без скрытых доплат</h2>
+          <p class="section__text">Первая прогулка-знакомство — бесплатно.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card price reveal">
+            <h3 class="price__name">Выгул 30 мин</h3>
+            <p class="price__value">500₽</p>
+            <ul class="price__list">
+              <li>Прогулка 30 минут</li>
+              <li>Фотоотчёт</li>
+              <li>Мытьё лап</li>
+            </ul>
+            <button type="button" class="btn btn--outline" data-plan="Выгул 30 мин — 500₽">Выбрать</button>
+          </article>
+          <article class="card price price--featured reveal">
+            <span class="price__tag">Популярное</span>
+            <h3 class="price__name">Передержка</h3>
+            <p class="price__value">1200₽ <span class="price__unit">/ сутки</span></p>
+            <ul class="price__list">
+              <li>Проживание в квартире</li>
+              <li>3 прогулки в день</li>
+              <li>Ежедневный видеоотчёт</li>
+            </ul>
+            <button type="button" class="btn btn--primary" data-plan="Передержка — 1200₽/сутки">Выбрать</button>
+          </article>
+          <article class="card price reveal">
+            <h3 class="price__name">Доп. услуга</h3>
+            <p class="price__value">300₽</p>
+            <ul class="price__list">
+              <li>Кормление или лекарства</li>
+              <li>Вычёсывание</li>
+              <li>Доп. 15 минут прогулки</li>
+            </ul>
+            <button type="button" class="btn btn--outline" data-plan="Доп. услуга — 300₽">Выбрать</button>
+          </article>
+        </div>
+
+        <div class="calc reveal" id="calc">
+          <div class="calc__controls">
+            <h3 class="calc__title">Калькулятор стоимости</h3>
+
+            <div class="calc__tabs" role="radiogroup" aria-label="Услуга">
+              <label class="calc__tab"><input type="radio" name="calcService" value="walk" checked> Выгул</label>
+              <label class="calc__tab"><input type="radio" name="calcService" value="stay"> Передержка</label>
+            </div>
+
+            <div class="calc__row">
+              <label for="calcAmount" class="form__label" id="calcAmountLabel">Прогулок в неделю</label>
+              <output class="calc__value" id="calcAmountValue" for="calcAmount">5</output>
+            </div>
+            <input type="range" id="calcAmount" class="calc__range" min="1" max="14" value="5">
+
+            <div class="calc__row">
+              <label for="calcDogs" class="form__label">Количество собак</label>
+              <output class="calc__value" id="calcDogsValue" for="calcDogs">1</output>
+            </div>
+            <input type="range" id="calcDogs" class="calc__range" min="1" max="3" value="1">
+
+            <label class="calc__check">
+              <input type="checkbox" id="calcExtra"> Кормление / лекарства (+300₽ за визит)
+            </label>
+          </div>
+
+          <div class="calc__result">
+            <span class="calc__result-label" id="calcPeriod">Итого за неделю</span>
+            <p class="calc__total" id="calcTotal" aria-live="polite">2 500₽</p>
+            <p class="calc__note" id="calcNote">Вторая собака — со скидкой 50%</p>
+            <button type="button" class="btn btn--primary" id="calcApply">Оформить заявку</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow">Отзывы</span>
+          <h2 class="section__title">Что говорят хозяева</h2>
+        </div>
+
+        <div class="carousel reveal" id="reviews-carousel" aria-roledescription="карусель" aria-label="Отзывы клиентов">
+          <div class="carousel__viewport">
+            <div class="carousel__track" aria-live="polite">
+              <figure class="review" data-rating="5">
+                <div class="review__inner">
+                  <div class="review__stars" role="img"></div>
+                  <blockquote class="review__text">«Оставляли Бусю на неделю, пока были в отпуске. Каждый день приходили видео — собака довольная и сытая. Вернулись, а она даже не хотела уходить!»</blockquote>
+                  <figcaption class="review__author">
+                    <span class="review__avatar" aria-hidden="true">А</span>
+                    <span>
+                      <span class="review__name">Анна К.</span>
+                      <span class="review__dog">хозяйка корги Буси</span>
+                    </span>
+                  </figcaption>
+                </div>
+              </figure>
+              <figure class="review" data-rating="5">
+                <div class="review__inner">
+                  <div class="review__stars" role="img"></div>
+                  <blockquote class="review__text">«Работаю допоздна, и выгул в обед — просто спасение. Всегда вовремя, присылают фото и маршрут. Рекс стал спокойнее дома.»</blockquote>
+                  <figcaption class="review__author">
+                    <span class="review__avatar" aria-hidden="true">М</span>
+                    <span>
+                      <span class="review__name">Михаил Р.</span>
+                      <span class="review__dog">хозяин овчарки Рекса</span>
+                    </span>
+                  </figcaption>
+                </div>
+              </figure>
+              <figure class="review" data-rating="4">
+                <div class="review__inner">
+                  <div class="review__stars" role="img"></div>
+                  <blockquote class="review__text">«Очень внимательно отнеслись к диете нашего мопса и дали лекарства строго по часам. Немного сложно было договориться о времени в выходные, но в целом — отлично.»</blockquote>
+                  <figcaption class="review__author">
+                    <span class="review__avatar" aria-hidden="true">Е</span>
+                    <span>
+                      <span class="review__name">Елена С.</span>
+                      <span class="review__dog">хозяйка мопса Персика</span>
+                    </span>
+                  </figcaption>
+                </div>
+              </figure>
+            </div>
+          </div>
+
+          <div class="carousel__controls">
+            <button type="button" class="icon-btn" data-carousel-prev aria-label="Предыдущий отзыв">←</button>
+            <div class="carousel__dots"></div>
+            <button type="button" class="icon-btn" data-carousel-next aria-label="Следующий отзыв">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="team">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow">Команда</span>
+          <h2 class="section__title">Выберите своего выгульщика</h2>
+          <p class="section__text">Все прошли проверку документов и стажировку. Нажмите на фильтр, чтобы найти подходящего.</p>
+        </div>
+
+        <div class="chips team__filters reveal" role="group" aria-label="Фильтр выгульщиков">
+          <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">Все</button>
+          <button type="button" class="chip" data-filter="big" aria-pressed="false">Крупные собаки</button>
+          <button type="button" class="chip" data-filter="puppy" aria-pressed="false">Щенки</button>
+          <button type="button" class="chip" data-filter="stay" aria-pressed="false">Передержка</button>
+          <button type="button" class="chip" data-filter="small" aria-pressed="false">Маленькие породы</button>
+        </div>
+
+        <div class="team">
+          <article class="walker reveal" data-tags="big puppy">
+            <img src="img/team-anna.jpg" alt="Выгульщица Анна обнимает золотистого ретривера в парке" class="walker__photo" loading="lazy" width="600" height="600">
+            <div class="walker__body">
+              <div class="walker__head">
+                <h3 class="walker__name">Анна</h3>
+                <span class="walker__rating" aria-label="Рейтинг 4,9 из 5">★ 4,9</span>
+              </div>
+              <p class="walker__meta">Опыт 4 года · Хамовники, Арбат</p>
+              <ul class="walker__tags">
+                <li>Крупные собаки</li>
+                <li>Щенки</li>
+              </ul>
+              <p class="walker__quote">«Знаю все собачьи площадки в центре. Учу щенков ходить на поводке без рывков.»</p>
+              <button type="button" class="btn btn--outline walker__btn" data-walker="Анна">Хочу гулять с Анной</button>
+            </div>
+          </article>
+          <article class="walker reveal" data-tags="big">
+            <img src="img/team-dmitry.jpg" alt="Выгульщик Дмитрий с чёрным лабрадором и бордер-колли" class="walker__photo" loading="lazy" width="600" height="600">
+            <div class="walker__body">
+              <div class="walker__head">
+                <h3 class="walker__name">Дмитрий</h3>
+                <span class="walker__rating" aria-label="Рейтинг 5 из 5">★ 5,0</span>
+              </div>
+              <p class="walker__meta">Опыт 6 лет · Сокольники, ВДНХ</p>
+              <ul class="walker__tags">
+                <li>Крупные собаки</li>
+                <li>Активные прогулки</li>
+              </ul>
+              <p class="walker__quote">«Бывший кинолог. Справляюсь с энергичными и реактивными собаками — бегаем, играем, учим команды.»</p>
+              <button type="button" class="btn btn--outline walker__btn" data-walker="Дмитрий">Хочу гулять с Дмитрием</button>
+            </div>
+          </article>
+          <article class="walker reveal" data-tags="stay small">
+            <img src="img/team-olga.jpg" alt="Выгульщица Ольга на скамейке с французским бульдогом и таксой" class="walker__photo" loading="lazy" width="600" height="600">
+            <div class="walker__body">
+              <div class="walker__head">
+                <h3 class="walker__name">Ольга</h3>
+                <span class="walker__rating" aria-label="Рейтинг 4,9 из 5">★ 4,9</span>
+              </div>
+              <p class="walker__meta">Опыт 8 лет · Митино, Строгино</p>
+              <ul class="walker__tags">
+                <li>Передержка</li>
+                <li>Маленькие породы</li>
+              </ul>
+              <p class="walker__quote">«Принимаю на передержку у себя дома. Малыши спят на диване, а не в переноске.»</p>
+              <button type="button" class="btn btn--outline walker__btn" data-walker="Ольга">Хочу гулять с Ольгой</button>
+            </div>
+          </article>
+        </div>
+        <p class="team__empty" id="teamEmpty" hidden>Под этот фильтр пока никого нет — оставьте заявку, подберём вручную.</p>
+      </div>
+    </section>
+
+    <section class="section" id="join">
+      <div class="container join">
+        <div class="join__info reveal">
+          <span class="section__eyebrow">Вакансии</span>
+          <h2 class="section__title">Станьте выгульщиком DogWalk</h2>
+          <p class="section__text">Любите собак и хотите зарабатывать на прогулках? Заполните анкету — пригласим на собеседование в течение 2 дней.</p>
+
+          <ul class="perks">
+            <li class="perk">
+              <span class="perk__title">До 70 000₽ в месяц</span>
+              <span class="perk__text">Выплаты каждую неделю на карту</span>
+            </li>
+            <li class="perk">
+              <span class="perk__title">Свободный график</span>
+              <span class="perk__text">Сами выбираете дни и время</span>
+            </li>
+            <li class="perk">
+              <span class="perk__title">Заказы рядом с домом</span>
+              <span class="perk__text">Подбираем клиентов в вашем районе</span>
+            </li>
+            <li class="perk">
+              <span class="perk__title">Обучение и страховка</span>
+              <span class="perk__text">Бесплатный курс от кинолога</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="walkerForm" novalidate>
+          <h3 class="form__title">Анкета выгульщика</h3>
+
+          <div class="form__row">
+            <div class="form__field">
+              <label class="form__label" for="wName">Имя и фамилия</label>
+              <input class="form__input" type="text" id="wName" name="name" autocomplete="name" maxlength="100" placeholder="Иван Петров" aria-describedby="wNameError">
+              <span class="form__error" id="wNameError" aria-live="polite"></span>
+            </div>
+            <div class="form__field">
+              <label class="form__label" for="wAge">Возраст</label>
+              <input class="form__input" type="number" id="wAge" name="age" min="18" max="75" inputmode="numeric" placeholder="25" aria-describedby="wAgeError">
+              <span class="form__error" id="wAgeError" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="form__field">
+              <label class="form__label" for="wPhone">Телефон</label>
+              <input class="form__input" type="tel" id="wPhone" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" maxlength="18" aria-describedby="wPhoneError">
+              <span class="form__error" id="wPhoneError" aria-live="polite"></span>
+            </div>
+            <div class="form__field">
+              <label class="form__label" for="wDistrict">Район / метро</label>
+              <input class="form__input" type="text" id="wDistrict" name="district" list="zoneList" maxlength="80" placeholder="Сокольники" aria-describedby="wDistrictError">
+              <span class="form__error" id="wDistrictError" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="form__field">
+            <label class="form__label" for="wExperience">Опыт с собаками</label>
+            <select class="form__input" id="wExperience" name="experience">
+              <option value="Только свои собаки">Только свои собаки</option>
+              <option value="До 1 года">Работал(а) выгульщиком до 1 года</option>
+              <option value="1–3 года">1–3 года</option>
+              <option value="Больше 3 лет">Больше 3 лет</option>
+              <option value="Кинолог / ветеринар">Кинолог / ветеринар</option>
+            </select>
+          </div>
+
+          <fieldset class="form__field form__fieldset">
+            <legend class="form__label">С какими собаками готовы работать</legend>
+            <div class="chips">
+              <label class="chip chip--check"><input type="checkbox" name="sizes" value="Маленькие"> Маленькие</label>
+              <label class="chip chip--check"><input type="checkbox" name="sizes" value="Средние"> Средние</label>
+              <label class="chip chip--check"><input type="checkbox" name="sizes" value="Крупные"> Крупные</label>
+              <label class="chip chip--check"><input type="checkbox" name="sizes" value="Щенки"> Щенки</label>
+            </div>
+            <span class="form__error" id="wSizesError" aria-live="polite"></span>
+          </fieldset>
+
+          <fieldset class="form__field form__fieldset">
+            <legend class="form__label">Когда можете гулять</legend>
+            <div class="chips">
+              <label class="chip chip--check"><input type="checkbox" name="days" value="Пн"> Пн</label>
+              <label class="chip chip--check"><input type="checkbox" name="days" value="Вт"> Вт</label>
+              <label class="chip chip--check"><input type="checkbox" name="days" value="Ср"> Ср</label>
+              <label class="chip chip--check"><input type="checkbox" name="days" value="Чт"> Чт</label>
+              <label class="chip chip--check"><input type="checkbox" name="days" value="Пт"> Пт</label>
+              <label class="chip chip--check"><input type="checkbox" name="days" value="Сб"> Сб</label>
+              <label class="chip chip--check"><input type="checkbox" name="days" value="Вс"> Вс</label>
+            </div>
+            <span class="form__error" id="wDaysError" aria-live="polite"></span>
+          </fieldset>
+
+          <div class="form__field">
+            <label class="form__label" for="wAbout">О себе <span class="form__optional">(необязательно)</span></label>
+            <textarea class="form__input" id="wAbout" name="about" maxlength="1000" placeholder="Есть ли своя собака, почему хотите у нас работать"></textarea>
+          </div>
+
+          <div class="form__trap" aria-hidden="true">
+            <label for="wWebsite">Не заполняйте это поле</label>
+            <input type="text" id="wWebsite" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form__field">
+            <label class="form__consent">
+              <input type="checkbox" id="wConsent" name="consent" aria-describedby="wConsentError">
+              <span>Согласен на обработку персональных данных</span>
+            </label>
+            <span class="form__error" id="wConsentError" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary">Отправить анкету</button>
+          <p class="form__error form__status" id="walkerStatus" role="alert"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow">Вопросы</span>
+          <h2 class="section__title">Частые вопросы</h2>
+        </div>
+
+        <div class="faq reveal">
+          <details class="faq__item" open>
+            <summary class="faq__q">Кто будет гулять с моей собакой?</summary>
+            <p class="faq__a">Проверенные выгульщики с опытом от 2 лет. Каждый проходит собеседование, проверку документов и стажировку. За питомцем закрепляется один человек.</p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Как передаются ключи?</summary>
+            <p class="faq__a">На знакомстве вы передаёте комплект ключей под расписку в договоре. Ключи хранятся без адреса и возвращаются по первому требованию.</p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Что будет, если собака заболеет на передержке?</summary>
+            <p class="faq__a">Сразу свяжемся с вами и отвезём питомца в ветклинику, с которой мы сотрудничаем, или к вашему ветеринару.</p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Берёте ли вы крупных или агрессивных собак?</summary>
+            <p class="faq__a">Крупных — да, с удовольствием. Собак с реактивностью берём после знакомства и гуляем индивидуально, в наморднике по договорённости.</p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Как оплатить услуги?</summary>
+            <p class="faq__a">Картой, по СБП или наличными. Постоянным клиентам — абонементы со скидкой до 15%.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <div class="container contacts">
+        <div class="reveal">
+          <span class="section__eyebrow">Контакты</span>
+          <h2 class="section__title">Оставьте заявку</h2>
+          <p class="section__text">Перезвоним в течение 15 минут, ответим на вопросы и договоримся о бесплатном знакомстве с питомцем.</p>
+
+          <ul class="contacts__list">
+            <li>
+              <a href="tel:+79991234567" class="contacts__item">
+                <span class="contacts__icon" aria-hidden="true">📞</span>
+                <span>
+                  <span class="contacts__label">Телефон</span>
+                  <span class="contacts__value">+7 (999) 123-45-67</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/79991234567" class="contacts__item" target="_blank" rel="noopener noreferrer">
+                <span class="contacts__icon" aria-hidden="true">💬</span>
+                <span>
+                  <span class="contacts__label">WhatsApp</span>
+                  <span class="contacts__value">Написать в WhatsApp</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:hello@dogwalk.ru" class="contacts__item">
+                <span class="contacts__icon" aria-hidden="true">✉️</span>
+                <span>
+                  <span class="contacts__label">Email</span>
+                  <span class="contacts__value">hello@dogwalk.ru</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <div class="contacts__item">
+                <span class="contacts__icon" aria-hidden="true">📍</span>
+                <span>
+                  <span class="contacts__label">Район работы</span>
+                  <span class="contacts__value">Москва, все районы внутри МКАД</span>
+                </span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="zone">
+            <label class="form__label" for="zoneInput">Проверьте, приедем ли к вам</label>
+            <div class="zone__row">
+              <input class="form__input" type="text" id="zoneInput" list="zoneList" placeholder="Район или метро" maxlength="80" aria-describedby="zoneResult">
+              <button type="button" class="btn btn--primary" id="zoneCheck">Проверить</button>
+            </div>
+            <p class="zone__result" id="zoneResult" aria-live="polite"></p>
+            <datalist id="zoneList">
+              <option value="Арбат"></option>
+              <option value="Хамовники"></option>
+              <option value="Тверской"></option>
+              <option value="Сокольники"></option>
+              <option value="ВДНХ"></option>
+              <option value="Митино"></option>
+              <option value="Строгино"></option>
+              <option value="Марьино"></option>
+              <option value="Измайлово"></option>
+              <option value="Чертаново"></option>
+              <option value="Химки"></option>
+              <option value="Мытищи"></option>
+              <option value="Красногорск"></option>
+              <option value="Люберцы"></option>
+              <option value="Балашиха"></option>
+            </datalist>
+          </div>
+
+          <img src="img/home-stay.jpg" alt="Бигль и корги отдыхают на пледе в уютной квартире на передержке" class="contacts__photo" loading="lazy" width="1200" height="800">
+        </div>
+
+        <form class="form reveal" id="requestForm" novalidate>
+          <h3 class="form__title">Заявка на услугу</h3>
+
+          <div class="form__field">
+            <label class="form__label" for="name">Имя</label>
+            <input class="form__input" type="text" id="name" name="name" placeholder="Как к вам обращаться" autocomplete="name" aria-describedby="nameError">
+            <span class="form__error" id="nameError" aria-live="polite"></span>
+          </div>
+
+          <div class="form__field">
+            <label class="form__label" for="phone">Телефон</label>
+            <input class="form__input" type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" maxlength="18" aria-describedby="phoneError">
+            <span class="form__error" id="phoneError" aria-live="polite"></span>
+          </div>
+
+          <div class="form__row">
+            <div class="form__field">
+              <label class="form__label" for="email">Email <span class="form__optional">(пришлём номер заявки)</span></label>
+              <input class="form__input" type="email" id="email" name="email" placeholder="you@mail.ru" autocomplete="email" aria-describedby="emailError">
+              <span class="form__error" id="emailError" aria-live="polite"></span>
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="dog">Кличка и порода</label>
+              <input class="form__input" type="text" id="dog" name="dog" placeholder="Буся, корги" maxlength="100">
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="form__field">
+              <label class="form__label" for="service">Услуга</label>
+              <select class="form__input" id="service" name="service">
+                <option value="Выгул">Выгул</option>
+                <option value="Передержка">Передержка</option>
+                <option value="Кормление и уход">Кормление и уход</option>
+                <option value="Пока не знаю">Пока не знаю</option>
+              </select>
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="date">Желаемая дата</label>
+              <input class="form__input" type="date" id="date" name="date">
+            </div>
+          </div>
+
+          <div class="form__field">
+            <label class="form__label" for="message">Сообщение</label>
+            <textarea class="form__input" id="message" name="message" placeholder="Порода, возраст собаки, удобное время"></textarea>
+          </div>
+
+          <div class="form__trap" aria-hidden="true">
+            <label for="website">Не заполняйте это поле</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form__field">
+            <label class="form__consent">
+              <input type="checkbox" id="consent" name="consent" aria-describedby="consentError">
+              <span>Согласен на обработку персональных данных</span>
+            </label>
+            <span class="form__error" id="consentError" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary">Отправить</button>
+          <p class="form__error form__status" id="formStatus" role="alert"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <a href="#home" class="logo">Dog<span>Walk</span></a>
+        <div class="footer__links">
+          <a href="tel:+79991234567" class="footer__link">📞 +7 (999) 123-45-67</a>
+          <a href="https://wa.me/79991234567" class="footer__link" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a>
+        </div>
+      </div>
+      <p class="footer__copy">© <span id="year">2026</span> DogWalk. Выгул и передержка собак в Москве. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="to-top" id="toTop" aria-label="Наверх">↑</button>
+
+  <a href="#contacts" class="sticky-cta" id="stickyCta">Бесплатное знакомство</a>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox__inner" role="dialog" aria-modal="true" aria-label="Просмотр фото">
+      <button type="button" class="lightbox__btn lightbox__close" data-lb-close aria-label="Закрыть">×</button>
+      <button type="button" class="lightbox__btn lightbox__prev" data-lb-prev aria-label="Предыдущее фото">←</button>
+      <figure class="lightbox__figure">
+        <img class="lightbox__img" id="lightboxImg" src="img/gallery-corgi.jpg" alt="Увеличенное фото из галереи" loading="lazy" width="1200" height="800">
+        <figcaption class="lightbox__caption" id="lightboxCaption"></figcaption>
+      </figure>
+      <button type="button" class="lightbox__btn lightbox__next" data-lb-next aria-label="Следующее фото">→</button>
+    </div>
+  </div>
+
+  <div class="modal" id="successModal" aria-hidden="true">
+    <div class="modal__window" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal__close" id="modalClose" aria-label="Закрыть">×</button>
+      <div class="modal__icon" aria-hidden="true">🐶</div>
+      <h3 class="modal__title" id="modalTitle">Спасибо!</h3>
+      <p class="modal__text" id="modalText">Мы свяжемся с вами в течение 15 минут.</p>
+      <p class="modal__note" id="modalNote" hidden></p>
+      <div class="modal__actions">
+        <a class="btn btn--outline" id="modalWhatsapp" href="https://wa.me/79991234567" target="_blank" rel="noopener noreferrer" hidden>Продублировать в WhatsApp</a>
+        <button type="button" class="btn btn--outline" id="modalViewApp" hidden>Открыть заявку</button>
+        <button type="button" class="btn btn--primary" id="modalOk">Хорошо</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal apps" id="appsModal" aria-hidden="true">
+    <div class="modal__window apps__window" role="dialog" aria-modal="true" aria-labelledby="appsTitle">
+      <button type="button" class="modal__close" id="appsClose" aria-label="Закрыть">×</button>
+
+      <div class="apps__view" id="appsListView">
+        <h3 class="apps__title" id="appsTitle">Мои заявки</h3>
+        <p class="apps__hint">Нажмите на заявку, чтобы посмотреть детали и статус.</p>
+        <ul class="apps__list" id="appsList"></ul>
+        <div class="apps__empty" id="appsEmpty">
+          <p>Заявок пока нет.</p>
+          <div class="apps__empty-actions">
+            <a href="#contacts" class="btn btn--primary" data-apps-go>Заказать прогулку</a>
+            <a href="#join" class="btn btn--outline" data-apps-go>Стать выгульщиком</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="apps__view" id="appsDetailView" hidden>
+        <button type="button" class="apps__back" id="appsBack">← Все заявки</button>
+        <p class="apps__number" id="appDetailNumber"></p>
+        <h3 class="apps__title" id="appDetailTitle"></h3>
+        <span class="apps__status" id="appDetailStatus"></span>
+        <ol class="apps__timeline" id="appDetailTimeline"></ol>
+        <dl class="apps__fields" id="appDetailFields"></dl>
+        <div class="apps__detail-actions">
+          <a class="btn btn--outline" id="appDetailWhatsapp" href="https://wa.me/79991234567" target="_blank" rel="noopener noreferrer">Написать в WhatsApp</a>
+          <button type="button" class="btn btn--danger" id="appDetailCancel">Отменить заявку</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
